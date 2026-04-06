@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: technician-compliance-system
+    runtime: node
+    plan: starter
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: USE_MOCK_SHEETS
+        value: "false"
+      - key: COMPLIANCE_ESCALATION_MINUTES
+        value: "1"

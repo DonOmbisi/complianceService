@@ -1,0 +1,34 @@
+{
+  "rows": [
+    {
+      "propertyId": "PROP-100",
+      "technicianName": "U12345",
+      "unit": "A-101",
+      "notes": ""
+    },
+    {
+      "propertyId": "PROP-100",
+      "technicianName": "U12345",
+      "unit": "A-102",
+      "notes": "Filter replaced"
+    },
+    {
+      "propertyId": "PROP-100",
+      "technicianName": "U12345",
+      "unit": "A-103",
+      "notes": ""
+    },
+    {
+      "propertyId": "PROP-100",
+      "technicianName": "Jane Doe",
+      "unit": "B-201",
+      "notes": ""
+    },
+    {
+      "propertyId": "PROP-200",
+      "technicianName": "John Smith",
+      "unit": "C-301",
+      "notes": "All good"
+    }
+  ]
+}
